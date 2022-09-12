@@ -1,0 +1,6 @@
+![completed dd from july](https://user-images.githubusercontent.com/52145666/189587743-e7116bb2-22a4-4236-82f0-059835594271.png)
+![dd completed](https://user-images.githubusercontent.com/52145666/189587748-ad240030-a310-4f09-a88b-ec989dbe8619.png)
+![ESI PRENOTES BEFORE DELETION](https://user-images.githubusercontent.com/52145666/189587749-81467ee0-f4ad-4933-900e-85217d597eb2.png)
+![FILE BEFORE DELETION](https://user-images.githubusercontent.com/52145666/189587750-a7ca8974-2e38-46cb-9f38-acee12a3bdfa.png)
+[reference for write up.pdf](https://github.com/Vensure-Mvppayroll/amberlowe.github.io/files/9545271/reference.for.write.up.pdf)
+[reference for write up.pdf](https://github.com/Vensure-Mvppayroll/amberlowe.github.io/files/9545276/reference.for.write.up.pdf)
